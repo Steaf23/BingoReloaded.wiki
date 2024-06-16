@@ -1,6 +1,7 @@
-## Minecraft Bingo 1.18+ Plug-In
+# Bingo Reloaded
+### A Minecraft Bingo 1.18+ Plug-In
 
-A Minecraft 1.18/1.19/1.20+ Spigot Plugin, take a look at the card viewer!
+A Minecraft 1.18/1.19/1.20/1.21+ Spigot Plugin, take a look at the card viewer!
 ![img](https://github.com/Steaf23/BingoReloaded/blob/main/screenshots/card.png)
 
 ## Key Features
