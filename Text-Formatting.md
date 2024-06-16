@@ -1,0 +1,1 @@
+Bingo reloaded provides a few ways to format text when for example changing the scoreboard text or when making a translation.
