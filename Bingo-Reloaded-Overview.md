@@ -1,5 +1,3 @@
-# Bingo Reloaded
-
 Contents:
 []
 []
