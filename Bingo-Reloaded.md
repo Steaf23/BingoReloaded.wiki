@@ -1,7 +1,7 @@
 ## Minecraft Bingo 1.18+ Plug-In
 
 A Minecraft 1.18/1.19/1.20+ Spigot Plugin, take a look at the card viewer!
-![img](screenshots/card.png)
+![img](https://github.com/Steaf23/BingoReloaded/blob/main/screenshots/card.png)
 
 ## Key Features
 - Play 3 different gamemodes
