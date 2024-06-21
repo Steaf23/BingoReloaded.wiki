@@ -2,22 +2,47 @@
 Bingo Reloaded v1.5.0 adds a set of commands that can be used from the console or by a `bingo.admin` player in-game. The purpose of these commands, as the name suggests, is to remove the middle man and automate bingo games more for server owners that want this plugin to work on its own. 
 
 All commands are tab completable. See the list of commands below for a full list.
+All commands require the <world_name> argument. This argument specifies what world the command should apply to. 
+For the default SINGULAR configuration this argument will be suggested when typing, but is the same name as the defaultWorldName option.
 
 Just like the /bingo menu settings, these commands apply to any future games of bingo until the server restarts or the option is overwritten by a new command.
 
 ## Commands
 
-- ### `/autobingo start`
+
+- ### `/autobingo <world_name> create`
+	Creates a new world to play bingo on. This will create a world in the plugin folder. Worlds for nether and end dimensions are created as well. You cannot create 2 worlds with the same name. <br>***A world must be created first to perform any other commands on it.***
+
+	Arguments: -
+
+- ### `/autobingo <world_name> destroy`
+	Destroys a created world. This will remove the world folder associated with this world, so make sure all players have left.
+<br>(The other way worlds get deleted is when the plugin reloads/ restarts.)
+
+	Arguments: -
+
+- ### `/autobingo <world_name> addplayer <player_name>`
+	Teleports the given player to this world's spawn point.
+
+	Arguments: -
+
+- ### `/autobingo <world_name> kickplayer <player_name> <target_world>`
+	Teleports the given player to the target_world's spawn point if they are present in the given world.
+
+	Arguments: -
+
+
+- ### `/autobingo <world_name> start`
 	Starts the bingo game. A single session/bingo world can only have 1 active game at a time. 
 
 	Arguments: -
 
-- ### `/autobingo end`
+- ### `/autobingo <world_name> end`
 	Ends the bingo game. alias for /bingo end.
     
     Arguments: -
 
-- ### `/autobingo gamemode <gamemode>`
+- ### `/autobingo <world_name> gamemode <gamemode>`
   Set the gamemode to use in the bingo game
   
   Arguments:
@@ -30,7 +55,7 @@ Just like the /bingo menu settings, these commands apply to any future games of 
     - '3'
     - '5'
 
-- ### `/autobingo kit <name>`
+- ### `/autobingo <world_name> kit <name>`
 	Select the kit to use in the bingo game.
 
 	Arguments:
@@ -41,7 +66,7 @@ Just like the /bingo menu settings, these commands apply to any future games of 
     - 'reloaded'
     - 'custom_1' through 'custom_5' (if undefined defaults to hardcore)
 
-- ### `/autobingo effects <effect_name | all | none> [true | false]`
+- ### `/autobingo <world_name> effects <effect_name | all | none> [true | false]`
 	Select the effects to use in the bingo game.
 
 	Arguments:
@@ -57,7 +82,7 @@ Just like the /bingo menu settings, these commands apply to any future games of 
     - 'false' turn off this effect in the bingo game.
     - 'true' turn on this effect in the bingo game.
 
-- ### `/autobingo card <card_name> [card_seed]`
+- ### `/autobingo <world_name> card <card_name> [card_seed]`
 	Select the card to use in the bingo game.
 
 	Arguments:
@@ -65,7 +90,7 @@ Just like the /bingo menu settings, these commands apply to any future games of 
   - *Optional** `[card_seed]`: select a card seed, with the same seed, and card_name, the same exact card tasks will also be generated.
     - Default value is 0, meaning no seed is used.
 
-- ### `/autobingo teamsize <teamsize>`
+- ### `/autobingo <world_name> teamsize <teamsize>`
 	Select the maximum amount of players per team in the bingo game.
 
 	**Note**: This will remove all players from existing teams when the new value is smaller than the old value.
@@ -73,19 +98,19 @@ Just like the /bingo menu settings, these commands apply to any future games of 
     Arguments:
   - *Required** `<teamsize>`: 
 
-- ### `/autobingo countdown <true | false>`
+- ### `/autobingo <world_name> countdown <true | false>`
   Enable countdown mode, set the duration of this gamemode using /autobingo duration.
 
   Arguments:
   - *Required** `<true | false>`: enable countdown mode when true.
 
-- ### `/autobingo duration <minutes>`
+- ### `/autobingo <world_name> duration <minutes>`
 	Select the duration of the timer in countdown mode. This command has no effect when countdown is set to false.
 
 	Arguments:
   - *Required** `<minutes>`: duration in minutes from 1 to 60.
 
-- ### `/autobingo team <player_name> <team_name | none | auto>`
+- ### `/autobingo <world_name> team <player_name> <team_name | none | auto>`
   Add the given player to the given team, using none will remove the player from any team they are on.
 
   Arguments:
@@ -94,22 +119,14 @@ Just like the /bingo menu settings, these commands apply to any future games of 
     - Use 'none' to remove the player from all teams
     - Use 'auto' to allow the plugin to pick the best team for the player when the game starts.
 
-- ### `/autobingo preset <load | save | remove> <preset_name>`
+- ### `/autobingo <world_name> preset <load | save | remove> <preset_name>`
   Select a settings preset to use for the next game.
   - *Required** `<load | save | remove>`: 
     - Specify whether to load, save, or remove a preset.
     - **Note**: when loading a preset, all previously selected settings for this game will be overwritten by the selected preset.
   - *Required** `<preset name>`: The name of the preset.
   
-- ### `/autobingo playerdata <load | save | remove> <player_name>`
-	Manage player data manually, should be used if the config options don't provide enough freedom in how you want to use player data.
-  (or when you need to recover data in certain situations).
-
-	Arguments:
-  - *Required** `<load | save | remove>`: Specify whether to load, save, or remove player data.
-  - *Required** `<player_name>`: The name of the player whose data will be loaded, saved, or removed.
-
-- ### `/autobingo vote <player_name> <vote_category> <vote_for>`
+- ### `/autobingo <world_name> vote <player_name> <vote_category> <vote_for>`
 	Place a vote for a specific category in the autobingo game, posing as a player.
   This is mainly used if you need a custom voting system, which may involve ranks and different permissions etc.. 
 
