@@ -22,8 +22,8 @@ A Minecraft 1.18/1.19/1.20/1.21+ Spigot Plugin, take a look at the card viewer!
 - Different tasks for every game, the game will choose between a list of over 230 tasks.
 - Create your own cards using the in-game card creator.
 - Have players vote for options before the game starts.
-- All settings can be configured using the `/autobingo` commands, click [here](https://github.com/Steaf23/BingoReloaded/blob/main/AutoBingo.md) for more information.
-- All messages can be translated, click [here](https://github.com/Steaf23/BingoReloaded/blob/main/translations.md) for more information
+- All settings can be configured using the `/autobingo` commands, click [here](https://github.com/Steaf23/BingoReloaded/wiki/Autobingo-Command) for more information.
+- All messages can be translated, click [here](https://github.com/Steaf23/BingoReloaded/wiki/Translations) for more information
 - Separate configurations to play a single game or to play multiple games at once across different worlds and dimensions.
 
 ## Overview
