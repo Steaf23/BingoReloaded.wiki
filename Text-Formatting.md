@@ -3,6 +3,8 @@ Bingo Reloaded provides a few ways to format text when for example changing the 
 Below are all types of formatting available.
 This formatting style is supported for translation files, scoreboard lines in scoreboards.yml and placeholder formats in placeholders.yml
 
+More information on translations can be found [here!](https://github.com/Steaf23/BingoReloaded/wiki/Translations)
+
 ## Basics
 
 - Colored or modified text can be created using either `&` or `§`. They can both be used in the same line if you wanted.
