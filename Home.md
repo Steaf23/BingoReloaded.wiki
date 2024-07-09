@@ -51,4 +51,3 @@ As a bingo admin, open the settings menu using `/bingo`. This menu can be used t
 - an admin can create a kit by using the `/bingo kits`
 
 # ===This page is still under construction===
-If you want to make suggestions, have questions or just want to hang out, be sure to join the discord server [here](https://discord.gg/AzZNxPRNPf)!
