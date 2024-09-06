@@ -46,7 +46,10 @@ As a bingo admin, open the settings menu using `/bingo`. This menu can be used t
 - **Lockout**. Be the first to complete the majority of the card to win. But there is a catch, items that other teams have gathered cannot be used again!
 - **Complete-All**. Be the first one to complete all items on the card. Complete-all games can be pretty long if you have made a hard card!
 ### Choose between 4 pre-made kits:
-- Hardcore
+- Hardcore: Receive no items, good luck!
+- Normal: Receive iron tools including a shovel with silk touch.
+- Overpowered: Receive Netherite tools and golden carrots, and the Go-Up-Wand.
+- Reloaded: Overpowered but with enchanted golden apples and an Elytra.
 ### Create your own kits:
 - an admin can create a kit by using the `/bingo kits`
 
