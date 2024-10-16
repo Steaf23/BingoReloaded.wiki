@@ -31,6 +31,10 @@ Just like the /bingo menu settings, these commands apply to any future games of 
 
 	Arguments: -
 
+- ### `/autobingo <world_name> kickplayers <target_world>`
+	Teleports all players of world_name to the target_world's spawn point.
+
+	Arguments: -
 
 - ### `/autobingo <world_name> start`
 	Starts the bingo game. A single session/bingo world can only have 1 active game at a time. 
