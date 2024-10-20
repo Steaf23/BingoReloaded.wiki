@@ -102,11 +102,15 @@ Just like the /bingo menu settings, these commands apply to any future games of 
     Arguments:
   - *Required** `<teamsize>`: 
 
-- ### `/autobingo <world_name> countdown <true | false>`
-  Enable countdown mode, set the duration of this gamemode using /autobingo duration.
+- ### `/autobingo <world_name> countdown <type>`
+  Used to determine the type of countdown to use, set the duration of the countdown using /autobingo duration.
 
   Arguments:
-  - *Required** `<true | false>`: enable countdown mode when true.
+  - *Required** `<type>`: can be any of:
+      - 'disabled`: No countdown timer is used.
+      - 'duration': Countdown timer is used, removing score goals, the game can only end when the time runs out (only relevant for hot-swap).
+        - duration works the same as time_limit on all other gamemodes.
+      - 'time_limit': Countdown timer is used, but does not take precedence over score goals.
 
 - ### `/autobingo <world_name> duration <minutes>`
 	Select the duration of the timer in countdown mode. This command has no effect when countdown is set to false.
@@ -114,12 +118,33 @@ Just like the /bingo menu settings, these commands apply to any future games of 
 	Arguments:
   - *Required** `<minutes>`: duration in minutes from 1 to 60.
 
+- ### `/autobingo <world_name> hotswap_goal <win_goal>`
+	Sets the required win score of hot-swap to `<win_goal>`, when playing hot-swap the first team to complete this many tasks wins.
+
+	Arguments:
+  - *Required** `<score>`: 
+      - score in amount of tasks to complete.
+
+- ### `/autobingo <world_name> hotswap_expire <true | false>`
+	When set to true, when playing hot-swap, tasks will expire automatically after some amount of time.
+
+	Arguments:
+  - *Required** `<true | false>`: 
+    - True to expire tasks automatically (default), false to only expire tasks when they get completed.
+
+- ### `/autobingo <world_name> complete_goal <win_goal>`
+	Sets the required win score of complete-x to `<win_goal>`, when playing complete-x the first team to complete this many tasks wins.
+
+	Arguments:
+  - *Required** `<score>`: 
+      - score in amount of tasks to complete.
+
 - ### `/autobingo <world_name> team <player_name> <team_name | none | auto>`
   Add the given player to the given team, using none will remove the player from any team they are on.
 
   Arguments:
   - *Required** `<player_name>`: name of the player to select a team for.
-  - *Required** `<team_name | none | auto>`: the name / id of the team, found in `/bingo teams` for custom made teams
+  - *Required** `<team_name | none | auto>`: the name / id of the team, found in `/bingo teamedit` for custom made teams
     - Use 'none' to remove the player from all teams
     - Use 'auto' to allow the plugin to pick the best team for the player when the game starts.
 
@@ -141,6 +166,18 @@ Just like the /bingo menu settings, these commands apply to any future games of 
       - 'gamemodes'
       - 'cards'
   - *Required** `<vote_for>`: The specific item within the vote category to vote for.
+
+- ### `/autobingo <world_name> playerdata <save | load | remove> <player_name>`
+	Command used to manage player data. The plugin will take care of this automatically.
+	This command is useful if you want to deal with playerdata manually. 
+	Can be used even when config.savePlayerInformation is set to false, to completely ignore the existing saving strategy.
+  Player Data is everything the player has in their inventory as well as their position, current health, hunger, etc...
+
+	Arguments:
+  - *Required** `<save | load | remove>`:
+      - specify whether to save new player data, load saved player data or remove existing player data.
+  - *Required** `<player_name>`: The name of the player to manage.
+
 
 ## Example
 Example of how you can set up a game using only autobingo commands:
