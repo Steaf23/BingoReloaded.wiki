@@ -1,4 +1,4 @@
-Auto Bingo Command Specifications (plugin V3.0.0)
+# Auto Bingo Command Specification (plugin V3.0.0)
 Bingo Reloaded v1.5.0 adds a set of commands that can be used from the console or by a `bingo.admin` player in-game. The purpose of these commands, as the name suggests, is to remove the middle man and automate bingo games more for server owners that want this plugin to work on its own. 
 
 All commands are tab completable. See the list of commands below for a full list.
