@@ -38,19 +38,7 @@ Otherwise a game will start once enough players have joined a team (4 by default
 If during the game your Bingo card has been lost, use `/bingo getcard` to get it back! When you obtain the right items the task should be completed immediately. If this is not the case you can complete items from the card by throwing them out of your inventory (using q when holding an item or dragging them with the mouse outside of the inventory slots).
 
 ## Features
-
-### Bingo Menu:
-As a bingo admin, open the settings menu using `/bingo`. This menu can be used to change all settings that will apply to the next game to be played.
-### 3 Different gamemodes:
-- **Regular**. This is the bingo everyone knows about. Be the first to complete 1 line going horizontally, vertically or diagonally to win the game!
-- **Lockout**. Be the first to complete the majority of the card to win. But there is a catch, items that other teams have gathered cannot be used again!
-- **Complete-All**. Be the first one to complete all items on the card. Complete-all games can be pretty long if you have made a hard card!
-### Choose between 4 pre-made kits:
-- Hardcore: Receive no items, good luck!
-- Normal: Receive iron tools including a shovel with silk touch.
-- Overpowered: Receive Netherite tools and golden carrots, and the Go-Up-Wand.
-- Reloaded: Overpowered but with enchanted golden apples and an Elytra.
-### Create your own kits:
-- an admin can create a kit by using the `/bingo kits`
-
-# ===This page is still under construction===
+Most features are described on their own pages.
+- [Gamemodes](https://github.com/Steaf23/BingoReloaded/wiki/Gamemodes)
+- [Kits](https://github.com/Steaf23/BingoReloaded/wiki/Kits)
+- [Bingo Menu](https://github.com/Steaf23/BingoReloaded/wiki/Bingo-Menu)
