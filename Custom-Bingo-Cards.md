@@ -1,0 +1,1 @@
+This page explains how to create your own cards inside of the plugin
