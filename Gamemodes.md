@@ -1,0 +1,3 @@
+- **Regular**. This is the bingo everyone knows about. Be the first to complete 1 line going horizontally, vertically or diagonally to win the game!
+- **Lockout**. Be the first to complete the majority of the card to win. But there is a catch, items that other teams have gathered cannot be used again!
+- **Complete-All**. Be the first one to complete all items on the card. Complete-all games can be pretty long if you have made a hard card!
