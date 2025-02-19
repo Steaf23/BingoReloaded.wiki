@@ -43,3 +43,4 @@ Most features are described on their own pages.
 - [Kits](https://github.com/Steaf23/BingoReloaded/wiki/Kits)
 - [Bingo Menu](https://github.com/Steaf23/BingoReloaded/wiki/Bingo-Menu)
 - [Custom Cards](https://github.com/Steaf23/BingoReloaded/wiki/Custom-Bingo-Cards)
+- [Bingo Command](https://github.com/Steaf23/BingoReloaded/wiki/Bingo-Command)
