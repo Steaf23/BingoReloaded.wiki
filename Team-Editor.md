@@ -1,0 +1,1 @@
+This page describes how to use the team editor menu to edit existing, create new, or remove teams from the available teams to play during bingo.
