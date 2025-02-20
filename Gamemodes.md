@@ -6,13 +6,13 @@ Gamemodes can be voted for using `/bingo vote` or by right-clicking the vote ite
 ### Card Size
 Card size is a setting that applies for every gamemode. Can be set to either 3 or 5 and controls how many rows and columns the bingo card will have. If you want shorter games, you can use a card size of 3.
 
-- ## Regular
+- ## Regular <sup>*since v1.0.0*</sup>
   Standard way to play bingo. The first team to complete 1 line going horizontally, vertically or diagonally to win the game.
 
   ### Mode specific settings
 	- ***Different cards generated per team***: Determines whether to generate separate cards per team or if every team should get the same tasks on their card.
 
-- ## Complete-X
+- ## Complete-X <sup>*since v1.0.0*</sup>
   Compete to complete as many tasks as possible. First team to complete the amount of tasks required by the complete goal wins the game.
 
   When the setting `countdown` is set to duration or time limit, the game will choose a winner based on how many tasks each team completed at the end, instead of using the complete goal.
@@ -21,11 +21,11 @@ Card size is a setting that applies for every gamemode. Can be set to either 3 o
 	- ***Different cards generated per team***: Determines whether to generate separate cards per team or if every team should get the same tasks on their card.
 	- ***Complete goal***: Determines the amount of tasks that need to be completed by a team to win. By default will be set to all of the tasks.
   
-- ## Lockout
+- ## Lockout <sup>*since v1.0.0*</sup>
   Be the first to complete the majority of the card to win. But there is a catch, items that other teams have gathered cannot be used again!
   Additionally, if a team cannot catch up to the leading team anymore, they will be elimated from the and are forced to spectate the rest of the game.
   
-- ## Hot-Swap
+- ## Hot-Swap <sup>*since v2.1.0*</sup>
   Similar to Lockout, however, instead of lockout out that task, a new one gets generated in its place. Play to complete the amount of tasks specified by the complete goal. 
 
   When the setting `countdown` is set to duration or time limit, the game will choose a winner based on how many tasks each team completed at the end, instead of using the complete goal.
