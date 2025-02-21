@@ -41,7 +41,8 @@ If during the game your Bingo card has been lost, use `/bingo getcard` to get it
 Most features are described on their own pages.
 - [Gamemodes](https://github.com/Steaf23/BingoReloaded/wiki/Gamemodes)
 - [Kits](https://github.com/Steaf23/BingoReloaded/wiki/Kits)
-- [Bingo Menu](https://github.com/Steaf23/BingoReloaded/wiki/Bingo-Menu)
 - [Custom Cards](https://github.com/Steaf23/BingoReloaded/wiki/Custom-Bingo-Cards)
+- [Game Options](https://github.com/Steaf23/BingoReloaded/wiki/Bingo-Menu)
 - [Bingo Command](https://github.com/Steaf23/BingoReloaded/wiki/Bingo-Command)
 - [Team Editor](https://github.com/Steaf23/BingoReloaded/wiki/Team-Editor)
+- [Autobingo Command](https://github.com/Steaf23/BingoReloaded/wiki/Autobingo-Command)
