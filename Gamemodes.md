@@ -1,5 +1,5 @@
 There are **4** gamemodes available to play. Each gamemode has separate settings that can be configured when selecting the gamemode in the `/bingo` menu.
-Below are all gamemodes alongside the mode specific settings they contain. Refer to [Bingo Menu](https://github.com/Steaf23/BingoReloaded/wiki/Bingo-Menu) for more information.
+Below are all gamemodes alongside the mode specific settings they contain. Refer to [Game Options](https://github.com/Steaf23/BingoReloaded/wiki/Game-Options) for more information about how to set up these gamemodes.
 
 Gamemodes can be voted for using `/bingo vote` or by right-clicking the vote item by any player with the `bingo.player` permission (which is everyone by default)
 
