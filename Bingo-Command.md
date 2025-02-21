@@ -55,3 +55,13 @@ Commands that can only be used by players with OP or the `bingo.admin` permissio
 	Sends a message listing all teams with atleast 1 player in them, alongside all players that are in those teams.
 - ### `/bingo about` <sup>*since v3.0.0*</sup>
 	Shows the version of the plugin and some other information about the plugin.
+- ### `/bingo reload [all | languages | worlds]` <sup>*since v3.1.0*</sup>
+	Reload part or all of the plugin. Used for when you change files externally, such as the config.yml or scoreboards.yml file for example.
+  #### Arguments
+  - `config`: Reload the config.yml file, reapplying configuration options where possible.
+  - `worlds`: ***Ends*** all currently running games, kicks all players from all worlds to the deafult world and removes plugin created worlds (only applicable to configuration MULTIPLE). Finally this option will recreate the default worlds according to the config, good as new. DO NOT USE DURING NORMAL GAMEPLAY (unless you want the game to be **abruptly** stopped)
+  - `placeholders`: Reloads the placeholders.yml file, making sure the next placeholders that get converted use the newly updated file.
+  - `scoreboard`: Reloads the scoreboards.yml file, but does not immediately apply the new scoreboards. Instead a `/bingo reload all` or `/bingo reload worlds` command needs to be used, or the current game has to be restarted.
+  - `data`: Reloads all other data files. These should normally not get edited outside of the plugin, but using NBT editors thsi can be done if desired. This option will reload the newly changed files.
+  - `languages`: Reloads currently language file (and en_us.yml as the fallback).
+  - `all`: Reloads all of the above in such an order that it is the same as restarting the plugin completely, excepting a small handful values used here and there. The best way to reload everythin this plugin contains is to simply restart the server itself.
