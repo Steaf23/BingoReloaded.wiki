@@ -1,2 +1,0 @@
-As a bingo admin, open the settings menu using `/bingo`. This menu can be used to change all settings that will apply to the next game to be played.
-Settings can be saved as a snapshot under what is known as a settings preset. You can create any number of presets and pick a default one for when the server starts up.
