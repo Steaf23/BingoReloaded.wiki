@@ -13,3 +13,7 @@
   - [Translations](https://github.com/Steaf23/BingoReloaded/wiki/Translations)
   - [Text Formatting](https://github.com/Steaf23/BingoReloaded/wiki/Text-Formatting)
   - [Text Formatting (before v3.0.0)](https://github.com/Steaf23/BingoReloaded/wiki/Text-Formatting-(Legacy))
+
+<br><br>
+- [Join the discord server](https://discord.gg/AzZNxPRNPf)
+- [Download this plugin on modrinth](https://modrinth.com/plugin/bingo-reloaded)
