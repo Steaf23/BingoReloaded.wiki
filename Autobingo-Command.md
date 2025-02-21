@@ -79,7 +79,7 @@ Just like the /bingo menu settings, these commands apply to any future games of 
     - 'night_vision'
     - 'fire_resistance'
     - 'no_fall' (no fall damage)
-    - 'card_speed' (speed I when holding card)
+    - 'card_speed'
   - *Optional** `[true | false]`: (doesn't apply to 'all' and 'none') can be any of:
     - 'false' turn off this effect in the bingo game.
     - 'true' turn on this effect in the bingo game.
