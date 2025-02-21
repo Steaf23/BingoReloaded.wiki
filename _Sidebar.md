@@ -17,3 +17,4 @@
 <br><br>
 - [Join the discord server](https://discord.gg/AzZNxPRNPf)
 - [Download this plugin on modrinth](https://modrinth.com/plugin/bingo-reloaded)
+<br><br>
