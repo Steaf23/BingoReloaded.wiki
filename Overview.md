@@ -59,3 +59,7 @@ Since version 3.1.0, 2 datapacks can be found inside the plugin folder, named `b
 
 ## Plugin Folder Structure
 All files of this plugin are found inside the plugin folder of the server. The files that end with .yml are easily editable in any text editor. all the files in the data folder are NBT files, which should not be edited. If you really want to, nothing is stopping you from pulling out an NBT editor to take a look at those files too.
+
+## Dependencies
+Bingo Reloaded requires a version of PacketEvents to be installed in order to function correctly.
+See [PacketEvents on Modrinth](https://modrinth.com/plugin/packetevents) to download it and put in the plugins folder.
