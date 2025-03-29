@@ -56,6 +56,8 @@ Usage of this command is similar to `/gamerule` from vanilla where just specifiy
 
 ## Smaller Biome Datapack
 Since version 3.1.0, 2 datapacks can be found inside the plugin folder, named `bingo_reloaded.zip` and `bingo_reloaded_lite.zip`. These datapacks contain different world generation, making the biomes smaller. bingo_reloaded_lite contains only the generation settings which can be used by the custom generation settings used by the configuration MULTIPLE to determine how to generate plugin created worlds. bingo_reload is a normal datapack that alters the generation of the default world. In both cases, to use this datapack, the desired version should be copied into the default worlds datapack folder. The default world is the world that gets loaded first when the server starts. 
+<br>
+Alternatively, click [here(bingoreloaded)](https://github.com/Steaf23/BingoReloaded/raw/refs/heads/main/BingoReloaded/src/main/resources/bingoreloaded_lite.zip) or [here(bingoreloaded_lite.zip)](https://github.com/Steaf23/BingoReloaded/raw/refs/heads/main/BingoReloaded/src/main/resources/bingoreloaded.zip) to download the datapacks manually. You can then create a world/datapacks folder to ensure the world gets generated with the datapack on startup.
 
 ## Plugin Folder Structure
 All files of this plugin are found inside the plugin folder of the server. The files that end with .yml are easily editable in any text editor. all the files in the data folder are NBT files, which should not be edited. If you really want to, nothing is stopping you from pulling out an NBT editor to take a look at those files too.
