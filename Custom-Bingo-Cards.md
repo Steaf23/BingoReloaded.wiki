@@ -4,7 +4,7 @@ To open the card editor, use the command `/bingo creator`, this will open a scre
 
 #### Breakdown:
 - A card is made up 1 or multiple lists.
-- When the card gets generated, it will use tasks from its list, respecting the amount of tasks specified by each list.
+- When the card gets generated, it will use tasks from all of it's lists, respecting the amount of tasks specified by each list.
 - The distribution can be configured in the by clicking on the Edit Cards button and then selecting the list to edit.
 - Tasks can be added to a list using the Edit lists button.
 - A List can contain any amount of items, advancements and statistics and can the categories can even combined in a single list.
