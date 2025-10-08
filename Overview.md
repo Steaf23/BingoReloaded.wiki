@@ -4,6 +4,9 @@
 A Minecraft 1.18/1.19/1.20/1.21+ Spigot Plugin, take a look at the card viewer!
 ![img](https://github.com/Steaf23/BingoReloaded/blob/main/screenshots/card.png)
 
+## Newly Added:
+**Bingo Reloaded Companion**: Download the client-side mod to improve your experience when playing Bingo. [Click here for more information](https://modrinth.com/mod/bingo-reloaded-companion)
+
 ## Key Features
 - Collect items, achieve advancements and complete statistic goals to finish tasks on the card. 
 - Play 4 different gamemodes
@@ -40,6 +43,7 @@ If during the game your Bingo card has been lost, use `/bingo getcard` to get it
 
 ## Feature Pages
 Most features are described on their own pages.
+- [Companion](https://modrinth.com/mod/bingo-reloaded-companion)
 - [Gamemodes](https://github.com/Steaf23/BingoReloaded/wiki/Gamemodes)
 - [Kits](https://github.com/Steaf23/BingoReloaded/wiki/Kits)
 - [Custom Cards](https://github.com/Steaf23/BingoReloaded/wiki/Custom-Bingo-Cards)
