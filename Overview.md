@@ -53,7 +53,7 @@ Most features are described on their own pages.
 - [Autobingo Command](https://github.com/Steaf23/BingoReloaded/wiki/Autobingo-Command)
 
 ## Configuration
-Bingo Reloaded offers a wide range of options to enable, disable, change, or otherwise alter. All of these options are found [here](https://github.com/Steaf23/BingoReloaded/blob/main/BingoReloaded/src/main/resources/config.yml), and more importantly, in the file called config.yml, located in the plugin folder after you install this plugin. All options are explained in that file so they will not be explained here.
+Bingo Reloaded offers a wide range of options to enable, disable, change, or otherwise alter. All of these options are found [here](https://github.com/Steaf23/BingoReloaded/blob/main/common/src/main/resources/config.yml), and more importantly, in the file called config.yml, located in the plugin folder after you install this plugin. All options are explained in that file so they will not be explained here.
 <br><br>
 There is also a command available ,`/bingoconfig`, to edit these options in-game. Note that not all configuration options can be applied instantly.
 Usage of this command is similar to `/gamerule` from vanilla where just specifiying the option without a value gives back the current value of that option and specifying a value attempts to set the option to that value.
