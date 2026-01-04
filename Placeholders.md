@@ -3,4 +3,4 @@ The link below takes you to the file describing all available placeholders, This
 
 To use the placeholders provided by Bingo Reloaded, you need to have the PlaceholderAPI plugin in your plugin folder.
 
-[Click here to see all placeholders in Bingo Reloaded](https://github.com/Steaf23/BingoReloaded/blob/main/BingoReloaded/src/main/resources/placeholders.yml)
+[Click here to see all placeholders in Bingo Reloaded](https://github.com/Steaf23/BingoReloaded/blob/main/common/src/main/resources/placeholders.yml)
