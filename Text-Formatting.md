@@ -48,7 +48,7 @@ Bingo Reloaded adds several components to this formatting to format the plugins 
   <br>
   - the given text inside the argument needs to match an existing translation key in the configured translation. If this translation requires arguments, they can be added as a comma separated list after the key as shown in the example.
   - Used primarily outside of the translation file, like in scoreboards.yml to set the title of the scoreboard.
-  - Can be used inside of the translation file as well, but be careful to not create cyclic references like defining `game.timer.duration: "<bing-translation:'game.timer.time_left'>"` followed by `game.timer.time_left: "<bingo_translation:'game.timer.duration'>"` will not work and the plugin will send a warning if it could be detected.
+  - Can be used inside of the translation file as well, but be careful to not create cyclic references like defining `game.timer.duration: "<bingo_translate:'game.timer.time_left'>"` followed by `game.timer.time_left: "<bingo_translate:'game.timer.duration'>"` will not work and the plugin will send a warning if it could be detected.
 
 ## Tip
 If you don't know how to use certain elements or want more examples, take a look at the translation files or the other configuration files. 
