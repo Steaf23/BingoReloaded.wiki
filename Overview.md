@@ -14,6 +14,7 @@ A Minecraft 1.18/1.19/1.20/1.21+ Spigot Plugin, take a look at the card viewer!
   - Lockout
   - Complete-all / Blackout
   - Hot-Swap (lockout but tasks expire)
+  - Blitz (short timer and completing tasks gets bonus time)
 - Select between 4 premade kits and create up to 5 custom kits.
   - Hardcore
   - Normal
