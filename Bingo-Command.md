@@ -25,7 +25,9 @@ Commands that can be used by everyone with the `bingo.player` permission (which 
 - ### `/bingo stats` <sup>*since v1.5.0*</sup><br>
 	Shows your statistics across all games of bingo. Player statistics need to be enabled for this command to work as intended.
 - ### `/bingo view` <sup>*since v3.1.0*</sup>
-	Allows the sender to view the card of any team during the game. Can be disabled using the config (but still accessible by players with the `bingo.admin` permission).
+	Allows the player to view their card without right-clicking with the card. For spectators this allows you to view the cards of all teams, which can be disabled using the config (but still accessible by players with the `bingo.admin` permission).
+- ### `/bingo leaderboard` <sup>*since 3.5.0*</sup>
+  View the leaderboard where you can see the outcomes of past games and discover which team had the best score overall. Can be disabled using the config.
 
 ## Admin commands
 Commands that can only be used by players with OP or the `bingo.admin` permission.
