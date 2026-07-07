@@ -23,7 +23,7 @@ Card size is a setting that applies for every gamemode. Can be set to either 3 o
   
 - ## Lockout <sup>*since v1.0.0*</sup>
   Be the first to complete the majority of the card to win. But there is a catch, items that other teams have gathered cannot be used again!
-  Additionally, if a team cannot catch up to the leading team anymore, they will be elimated from the and are forced to spectate the rest of the game.
+  Additionally, if a team cannot catch up to the leading team anymore, they will be eliminated from the and are forced to spectate the rest of the game.
   
 - ## Hot-Swap <sup>*since v2.1.0*</sup>
   Similar to Lockout, however, instead of lockout out that task, a new one gets generated in its place. Play to complete the amount of tasks specified by the complete goal. 
@@ -31,8 +31,16 @@ Card size is a setting that applies for every gamemode. Can be set to either 3 o
   When the setting `countdown` is set to duration or time limit, the game will choose a winner based on how many tasks each team completed at the end, instead of using the complete goal.
   
   ### Mode specific settings
-  	- ***Complete goal***: Determines the amount of tasks that need to be completed by a team to win. By default will be set to all of the tasks.
+    - ***Complete goal***: Determines the amount of tasks that need to be completed by a team to win. By default will be set to all of the tasks.
   	- ***Expire tasks***: By default, tasks will not expire. By enabling this setting every task will expire after a random amount of time and gets swapped for a new one.
+
+- ## Blitz <sup>*since 3.5.0*</sup>
+  Unique gamemode only played in a single team. Start on a short timer and gain extra time by completing tasks. Complete tasks until the time runs out.
+    
+  ### Mode specific settings
+    - ***Start Duration***: How much time you get at the start of the game.
+    - ***Bonus Duration***: How much extra time you get by completing a task.
+    - ***Recovery Delay***: The amount of items can be completed at once. If this is set to 3, the 4th completed task will regenerate the first completed task.
 
 # Deathmatch
 If no winner can be decided after the time runs out (applicable when setting `countdown` to duration), a deathmatch will begin.
