@@ -47,6 +47,6 @@ If no winner can be decided after the time runs out (applicable when setting `co
 Only the players that are competing for first place can play in the deathmatch.
 The deathmatch starts by counting down before revealing a random item from the card that the competing players have to get. The first player to get this item, wins the deathmatch. 
 
-Alternatively, deathmatch can be started at any point during the game using the `/bingo deathmatch` command (as a server admin with the `bingo.admin` permission).
+Alternatively, deathmatch can be started at any point during the game using the `/bingo deathmatch` command (as a player with the `bingo.host` or `bingo.admin` permission).
 In this case everyone will be able to play along in the deathmatch. A deathmatch can only be started while a game is already ongoing.
 This can be used to naturally end the game in the fairest way possible when for example all teams agree that it has gone on for too long.
