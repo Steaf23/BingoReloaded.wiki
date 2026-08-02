@@ -9,6 +9,7 @@
   - [Bingo Command](https://github.com/Steaf23/BingoReloaded/wiki/Bingo-Command)
   - [Autobingo Command](https://github.com/Steaf23/BingoReloaded/wiki/Autobingo-Command)
 - Other
+  - [Grid Teleportation](https://github.com/Steaf23/BingoReloaded/wiki/Grid-Teleportation)
   - [PlaceHolder API](https://github.com/Steaf23/BingoReloaded/wiki/Placeholders)
   - [Translations](https://github.com/Steaf23/BingoReloaded/wiki/Translations)
   - [Text Formatting](https://github.com/Steaf23/BingoReloaded/wiki/Text-Formatting)
